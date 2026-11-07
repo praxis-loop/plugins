@@ -38,17 +38,17 @@
         "value": "main"
       },
       "resolved": {
-        "commit": "fb06be76abeae7dd606960a32f2b10c1d1798e0d",
-        "treeSha": "7b73ce8362147ebb3d396ba5cfbb4912dae9ae20"
+        "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
+        "treeSha": "fb5374589e443cf9e310fb801bd6f519ce1b8d06"
       },
       "target": "plugins/sepia",
       "platforms": [
         "claude",
         "codex"
       ],
-      "version": "0.12.4",
-      "contentSha256": "sha256:12b67dc621d2b997fe6d1776a84fcd8db85adb357a2de3894aa2daa96be3e975",
-      "syncedAt": "2026-10-16T08:22:14.403Z",
+      "version": "0.13.0",
+      "contentSha256": "sha256:48c9156aa39b4f45d4642eee310bae45dc9201aba2f659bf09b1008e7f7cede1",
+      "syncedAt": "2026-11-07T10:31:23.903Z",
       "riskFlags": [
         "contains executable helper scripts",
         "contains network command",
@@ -64,8 +64,8 @@
         "value": "main"
       },
       "resolved": {
-        "commit": "b38be6a7f6350964d59328b52f0624e1d1d552d1",
-        "treeSha": "a3358aa98b4484b71424410dcfbdd2a9d03d3211"
+        "commit": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+        "treeSha": "f4836fe8429f4c36fae9d32aa105331e238c3af1"
       },
       "target": "plugins/ecc",
       "platforms": [
@@ -73,8 +73,8 @@
         "codex"
       ],
       "version": "2.2.3",
-      "contentSha256": "sha256:67220f9634b300ef19b70c6b7b22015833160f0a441bb9990004d8f90f2928d9",
-      "syncedAt": "2026-10-30T10:18:29.348Z",
+      "contentSha256": "sha256:3871251dc2a568c599929eb917a4009076fd0600ced63639b3aa9d4f968a788c",
+      "syncedAt": "2026-11-07T10:31:20.459Z",
       "riskFlags": [
         "contains MCP components",
         "contains destructive delete command",
@@ -95,16 +95,16 @@
         "value": "main"
       },
       "resolved": {
-        "commit": "df3a4abe7d0840d5f60324812c432e00b66a4e75",
-        "treeSha": "786086ebc5b251c036c64a3cd487a36f6ce02a07"
+        "commit": "687bc381bc9091bf252c0a05303640561014a425",
+        "treeSha": "6901d832fb4a2133f55078e3a60d46d63138cbfa"
       },
       "target": "plugins/impeccable",
       "platforms": [
         "claude"
       ],
       "version": "4.8.0",
-      "contentSha256": "sha256:907844d3c4fc66b4cbdffb1e15b1ca6a04db6bb389ccc47f77bba2e6acec6ea6",
-      "syncedAt": "2026-10-30T10:18:31.271Z",
+      "contentSha256": "sha256:5b72f1a45bc83b90188f042d2fb83966f2a0d37772ad4f7fb8dccc0b35f61771",
+      "syncedAt": "2026-11-07T10:31:22.600Z",
       "riskFlags": [
         "contains executable helper scripts",
         "contains lifecycle hooks",

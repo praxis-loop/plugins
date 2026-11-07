@@ -53,7 +53,7 @@
       "source": "./plugins/sepia",
       "description": "De-AI writing package with the general Sepia router plus five separate operation entries: write, review, refactor, recreate, and hemingway.",
       "category": "writing",
-      "version": "0.12.4",
+      "version": "0.13.0",
       "homepage": "https://github.com/Nanako0129/sepia",
       "repository": "https://github.com/Nanako0129/sepia",
       "license": "MIT"
