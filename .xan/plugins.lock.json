@@ -64,8 +64,8 @@
         "value": "main"
       },
       "resolved": {
-        "commit": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
-        "treeSha": "f4836fe8429f4c36fae9d32aa105331e238c3af1"
+        "commit": "3f14a103a8694e51c1df9a806217a6d0b5f7a6f7",
+        "treeSha": "74c3acd6cc35679aee3b957372b180c97a68cf3f"
       },
       "target": "plugins/ecc",
       "platforms": [
@@ -73,8 +73,8 @@
         "codex"
       ],
       "version": "2.2.3",
-      "contentSha256": "sha256:3871251dc2a568c599929eb917a4009076fd0600ced63639b3aa9d4f968a788c",
-      "syncedAt": "2026-11-07T10:31:20.459Z",
+      "contentSha256": "sha256:69a9c9a6d0eb4e2d3a82d7b56db01bb0539b547f131e899aa3fc7d285cc86e0d",
+      "syncedAt": "2026-11-17T12:13:07.464Z",
       "riskFlags": [
         "contains MCP components",
         "contains destructive delete command",
@@ -95,16 +95,16 @@
         "value": "main"
       },
       "resolved": {
-        "commit": "687bc381bc9091bf252c0a05303640561014a425",
-        "treeSha": "6901d832fb4a2133f55078e3a60d46d63138cbfa"
+        "commit": "d41d9860b0094dcb68030657da63461212835aaa",
+        "treeSha": "01199290d568f09219335ac73f97f20ff2868405"
       },
       "target": "plugins/impeccable",
       "platforms": [
         "claude"
       ],
-      "version": "4.8.0",
-      "contentSha256": "sha256:5b72f1a45bc83b90188f042d2fb83966f2a0d37772ad4f7fb8dccc0b35f61771",
-      "syncedAt": "2026-11-07T10:31:22.600Z",
+      "version": "4.9.2",
+      "contentSha256": "sha256:86701e473588da60e00c4a98f8d5c4809169bbd567dbe8118b1a53c577217794",
+      "syncedAt": "2026-11-17T12:13:09.812Z",
       "riskFlags": [
         "contains executable helper scripts",
         "contains lifecycle hooks",
