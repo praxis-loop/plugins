@@ -88,3 +88,7 @@ node tools/pluginctl update example
 ```
 
 更多设计细节见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+
+## Impeccable 引擎预装
+
+Impeccable 启动脚本按相邻的 `VERSION` 查找引擎缓存。更新插件后先核对版本和平台。需要预装时使用上游对应平台的发布文件和 SHA-256，核验再放到脚本指定的缓存路径。续传同一文件时只使用一个下载进程。项目是否启用 hook 由项目自己决定，可查插件的 `/impeccable hooks off` 命令。
